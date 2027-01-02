@@ -4,10 +4,17 @@
     <title>Font Designers &amp; Kinetic Typography Guild</title>
     <link>https://font-designers-kinetic-typography-guild.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:51 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:59:48 GMT</lastBuildDate>
     <atom:link href="https://font-designers-kinetic-typography-guild.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                    <item>
+                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Rust Language News &amp; Updates (Telegram)</title>
+      <link>https://t.me/rust_lang_news</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/font-designers-kinetic-typography-guild/#font-designers-kinetic-typography-guild-discord-25-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:59:48 GMT</pubDate>
+      <description>Newly verified community added to Font Designers &amp; Kinetic Typography Guild: Official community Discord server for the Rust programming language with dedicated channels for crates, async, and compiler work.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Rust Programming Language Discord (Discord)</title>
       <link>https://discord.gg/rust-lang</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/font-designers-kinetic-typography-guild/#font-designers-kinetic-typography-guild-reddit-24-2026-12-31</guid>
@@ -174,12 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/font-designers-kinetic-typography-guild/#font-designers-kinetic-typography-guild-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:29:22 GMT</pubDate>
       <description>Newly verified community added to Font Designers &amp; Kinetic Typography Guild: Premier forum for machine learning research, theoretical papers, benchmark debates, and open-source models.</description>
-    </item>
-<item>
-      <title>Font Designers &amp; Kinetic Typography Guild Initial Release</title>
-      <link>https://font-designers-kinetic-typography-guild.vercel.app/</link>
-      <pubDate>Thu, 17 Sep 2026 11:25:58 GMT</pubDate>
-      <description>Initial collection of verified communities published.</description>
     </item>
   </channel>
 </rss>
